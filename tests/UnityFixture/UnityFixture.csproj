@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <LangVersion>12</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Launcher.cs" />
+    <Compile Include="../../sandbox/HulinLan/Room.cs" Link="Room.cs" />
+    <Compile Include="../../src/HulinSandbox/SandboxMode.cs" Link="SandboxMode.cs" />
+    <ProjectReference Include="../../src/HulinProgress/HulinProgress.csproj" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(FixtureManaged)\UnityEngine.CoreModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

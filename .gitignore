@@ -1,0 +1,32 @@
+.tools/
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+references/offline/
+
+# Local dependencies, build output and player data
+/dist/
+/references/
+*.exe
+*.rar
+*.7z
+*.unity3d
+*.assets
+*.vdf
+*.log
+*.tmp
+*.bak
+*.user
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+backrooms_*.json*
+slot-*.json*
+/docs/live-*/menu.png
+
+# This machine only.
+/Update-Remote.ps1

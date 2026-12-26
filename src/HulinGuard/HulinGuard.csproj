@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Hulin Backrooms RPG</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/ModeChoice.cs" Link="ModeChoice.cs" />
+    <Reference Include="BepInEx" HintPath="../../.tools/Bep5/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(GameDir)/BackroomsRPG_Data/Managed/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameDir)/BackroomsRPG_Data/Managed/UnityEngine.CoreModule.dll" Private="false" />
+  </ItemGroup>
+</Project>
