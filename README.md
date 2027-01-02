@@ -4,13 +4,13 @@
 
 **[下載模組](https://github.com/SmallLoOwO/hulin-mod/releases/latest)**（每個模組一個 zip，要哪個拿哪個）
 
-| 模組 | 版本 | 內容 | 預設 |
-|---|---|---|---|
-| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 |
-| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 |
-| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 |
-| 白里單騎 | 0.1.0 | 一個人打多人份 | 關 |
-| 回合拆分 | 0.1.0 | 相鄰的玩家回合各自選、各自結算 | 關 |
+| 模組 | 版本 | 內容 | 預設 | 下載 |
+|---|---|---|---|---|
+| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.DiceLog-0.2.1.zip) |
+| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.Growth-0.2.0.zip) |
+| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.ModManager-1.2.1.zip) |
+| 白里單騎 | 0.1.0 | 一個人打多人份 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.LoneWolf-0.1.0.zip) |
+| 回合拆分 | 0.1.0 | 相鄰的玩家回合各自選、各自結算 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.SplitTurns-0.1.0.zip) |
 
 ## 骰面明細
 
@@ -26,9 +26,13 @@
 
 ## 模組管理器
 
+![模組管理器](docs/images/modmanager.png)
+
 主選單左上角多一個模組清單，可以看說明、開關模組。它只改介面，但遊戲一樣把它算進版本比對：多人時要嘛大家都裝同版，要嘛都不裝。
 
 ## 白里單騎（測試中）
+
+![白里單騎](docs/images/lonewolf.png)
 
 房裡只有你一人時生效。選角大廳上方的按鈕選 4／6／8 人（預設 8），或選「關」。
 
@@ -39,6 +43,8 @@
 - 倍率是試算出來的，還沒實玩調過
 
 ## 回合拆分
+
+![回合拆分](docs/images/splitturns.png)
 
 戰鬥中相鄰的玩家回合不再併成一次選擇，每一格各自選、各自結算。房裡每個人都要裝同一版並開啟。
 
