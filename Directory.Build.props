@@ -1,7 +1,0 @@
-<Project>
-  <!-- No PDB: release DLLs must not carry the build machine's paths. -->
-  <PropertyGroup>
-    <DebugType>none</DebugType>
-    <DebugSymbols>false</DebugSymbols>
-  </PropertyGroup>
-</Project>
