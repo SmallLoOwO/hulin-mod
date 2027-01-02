@@ -6,11 +6,11 @@
 
 | 模組 | 版本 | 內容 | 預設 | 下載 |
 |---|---|---|---|---|
-| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.DiceLog-0.2.1.zip) |
-| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.Growth-0.2.0.zip) |
-| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.ModManager-1.2.1.zip) |
-| 白里單騎 | 0.1.0 | 一個人打多人份 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.LoneWolf-0.1.0.zip) |
-| 回合拆分 | 0.1.0 | 相鄰的玩家回合各自選、各自結算 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02/SmallLo.SplitTurns-0.1.0.zip) |
+| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.DiceLog-0.2.1.zip) |
+| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.Growth-0.2.0.zip) |
+| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.ModManager-1.2.1.zip) |
+| 白里單騎 | 0.2.0 | 一個人打多人份 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.LoneWolf-0.2.0.zip) |
+| 回合拆分 | 0.1.0 | 相鄰的玩家回合各自選、各自結算 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.SplitTurns-0.1.0.zip) |
 
 ## 骰面明細
 
@@ -40,9 +40,9 @@
 
 - 敵人照 N 人隊伍出現，你每輪有 N 格行動
 - 經驗 ×N、硬幣 ×1.4
-- 受到的傷害：4 人不打折、6 人 ×0.6、8 人 ×0.3
+- 受到的傷害：4 人 ×0.85、6 人 ×0.55、8 人 ×0.25
 - 敵人的命中與傷害不再隨你的等級增加
-- 倍率是試算出來的，還沒實玩調過
+- 倍率是機器人跑整趟冒險定的，還沒經真人實玩
 
 ## 回合拆分
 
