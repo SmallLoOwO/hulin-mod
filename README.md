@@ -6,11 +6,11 @@
 
 | 模組 | 版本 | 內容 | 預設 | 下載 |
 |---|---|---|---|---|
-| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.DiceLog-0.2.1.zip) |
-| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.Growth-0.2.0.zip) |
-| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.ModManager-1.2.1.zip) |
-| 白里單騎 | 0.2.0 | 一個人打多人份 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.LoneWolf-0.2.0.zip) |
-| 回合拆分 | 0.1.0 | 相鄰的玩家回合各自選、各自結算 | 關 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-2/SmallLo.SplitTurns-0.1.0.zip) |
+| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.DiceLog-0.2.1.zip) |
+| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.Growth-0.2.0.zip) |
+| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.ModManager-1.2.1.zip) |
+| 白里單騎 | 0.3.0 | 一個人打多人份 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.LoneWolf-0.3.0.zip) |
+| 回合拆分 | 0.2.0 | 相鄰的玩家回合各自選、各自結算 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.SplitTurns-0.2.0.zip) |
 
 ## 骰面明細
 
@@ -36,13 +36,37 @@
 
 ![白里單騎](docs/images/lonewolf.png)
 
-房裡只有你一人時生效。選角大廳上方的按鈕選 4／6／8 人（預設 8），或選「關」。
+房裡只有你一人時生效（娛樂模式的塔除外）。選角大廳上方的按鈕選 4／6／8 人（預設 8），或選「關」回到原版。
 
-- 敵人照 N 人隊伍出現，你每輪有 N 格行動
-- 經驗 ×N、硬幣 ×1.4
-- 受到的傷害：4 人 ×0.85、6 人 ×0.55、8 人 ×0.25
-- 敵人的命中與傷害不再隨你的等級增加
-- 倍率是機器人跑整趟冒險定的，還沒經真人實玩
+敵人照 N 人隊伍出現：數量、血量、命中都按 N 人算，而且全部打你一個。
+
+### 8 人份的攻擊打一個人，為什麼不會馬上倒
+
+| 做法 | 內容 |
+|---|---|
+| 受傷打折 | 戰鬥中的體力和理智傷害：4 人 ×0.85、6 人 ×0.55、8 人 ×0.25。8 人時挨四下大約等於原本一下 |
+| 小傷害按機率 | 打折後不足 1 的部分變成機率。例如 2 點 ×0.25：一半機率扣 1，一半不扣 |
+| 一輪行動 N 次 | 能更快打倒敵人，敵人越少挨打越少 |
+| 保證先動 | N 次行動裡有 1 次一定排最前面，不會還沒出手就被圍毆 |
+| 每格各自決定 | 看順序條決定這一格要打還是防禦。防禦、閃避、嘲諷撐到你的下一格 |
+| 升級快 | 經驗 ×N |
+| 敵人不跟著變強 | 取消敵人隨你的等級增加的命中和傷害（血量照樣增加） |
+
+不打折的：真實傷害、飢餓和口渴、戰鬥外的事件傷害。
+
+倒地就結束，沒有隊友能救，所以仍然會死。硬幣 ×1.4，武器耐久和彈藥只有 1/N 機率消耗。
+
+### 倍率怎麼定的
+
+機器人在困難難度跑整趟冒險（每種設定 158 趟）：
+
+| | 原版單人 | 4 人 | 6 人 | 8 人 |
+|---|---|---|---|---|
+| 走到第 3 層 | 56% | 73% | 72% | 80% |
+| 走到第 5 層 | 27% | 41% | 48% | 47% |
+| 走到第 7 層 | 17% | 25% | 32% | 32% |
+
+惡夢難度只有前幾層比原版好。機器人打得比真人差，數字只能拿來比較，還沒經真人實玩。覺得太簡單或太難，可以在大廳選單自己調倍率。
 
 ## 回合拆分
 
@@ -50,13 +74,13 @@
 
 上：原版（兩格一起亮）。下：開模組（一次只亮一格）。
 
-戰鬥中相鄰的玩家回合不再併成一次選擇，每一格各自選、各自結算。房裡每個人都要裝同一版並開啟。
+戰鬥中相鄰的玩家回合不再併成一次選擇，每一格各自選、各自結算。房裡每個人都要裝同一版。
 
 ## 安裝
 
 1. 安裝 [BepInEx 5.4.23.6（x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)。
 2. 關閉遊戲，把模組 zip 解壓到遊戲資料夾（`BackroomsRPG.exe` 那層）。
-3. 開遊戲，在「模組」頁確認。白里單騎和回合拆分要在這裡開啟後重開遊戲；第一次開啟前可能只顯示 `SmallLo.LoneWolf`、`SmallLo.SplitTurns`。
+3. 開遊戲，在「模組」頁確認。之前裝過舊版、把它關掉的人，要在這裡重新開啟後重開遊戲。
 
 升級時先刪掉 `BepInEx/plugins/` 裡同名的資料夾再解壓。要移除就刪掉那個資料夾。
 
