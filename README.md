@@ -6,11 +6,12 @@
 
 | 模組 | 版本 | 內容 | 預設 | 下載 |
 |---|---|---|---|---|
-| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.DiceLog-0.2.1.zip) |
-| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.Growth-0.2.0.zip) |
-| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.ModManager-1.2.1.zip) |
-| 白里單騎 | 0.3.0 | 一個人打多人份 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.LoneWolf-0.3.0.zip) |
-| 回合拆分 | 0.2.0 | 相鄰的玩家回合各自選、各自結算 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-3/SmallLo.SplitTurns-0.2.0.zip) |
+| 骰面明細 | 0.2.1 | 戰鬥紀錄列出每顆傷害骰與加成 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.DiceLog-0.2.1.zip) |
+| 等級成長 | 0.2.0 | 多人冒險的升級與傷害調整 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.Growth-0.2.0.zip) |
+| 模組管理器 | 1.2.1 | 主選單左上角的模組清單，看說明、開關模組 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.ModManager-1.2.1.zip) |
+| 白里單騎 | 0.3.0 | 一個人打多人份 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.LoneWolf-0.3.0.zip) |
+| 回合拆分 | 0.2.0 | 相鄰的玩家回合各自選、各自結算 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.SplitTurns-0.2.0.zip) |
+| 一次跳過 | 0.1.0 | 文字速度「一次全部」時，不用點畫面直接跳到最後 | 開 | [zip](https://github.com/SmallLoOwO/hulin-mod/releases/download/mods-2027.01.02-4/SmallLo.InstantSkip-0.1.0.zip) |
 
 ## 骰面明細
 
@@ -78,6 +79,16 @@
 上：原版（兩格一起亮）。下：開模組（一次只亮一格）。
 
 戰鬥中相鄰的玩家回合不再併成一次選擇，每一格各自選、各自結算。房裡每個人都要裝同一版。
+
+## 一次跳過
+
+![開戰 1 秒後的行動選單](docs/images/instantskip.png)
+
+上：原版。下：開模組。都是開戰 1 秒後。
+
+遊戲的「文字速度」選「一次全部」時，原版仍會逐行停頓，並播放骰子和先攻動畫，要自己點畫面才跳過。本模組在有內容待播時自動幫你點。其他速度不受影響。
+
+跳過的特效和音效不會播（和手動點一樣）。樓層標題卡、QTE、等其他玩家不會跳過。只改本機畫面；房裡每個人要裝同一版。多人連線尚未實測。
 
 ## 安裝
 
